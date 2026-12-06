@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="lab02_modules/lab02_modules.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52">
+    <Build Project="false" />
+  </Project>
+  <Project Path="lab02_package/lab02_package.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52">
+    <Build Project="false" />
+  </Project>
+</Solution>
